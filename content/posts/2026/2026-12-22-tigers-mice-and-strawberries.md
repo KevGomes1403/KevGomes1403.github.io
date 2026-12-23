@@ -1,0 +1,24 @@
+---
+title: "Tigers, Mice, and Strawberries"
+date: 2026-12-22
+categories:
+  - "personal"
+---
+
+*A man traveling across a field encountered a tiger. He fled, the tiger after him. Coming to a precipice, he caught hold of the root of a wild vine and swung himself down over the edge. The tiger sniffed at him from above. Trembling, the man looked down to where, far below, another tiger was waiting to eat him. Only the vine sustained him. Two mice, one white and one black, little by little started to gnaw away at the vine. The man saw a luscious strawberry near him. Grasping the vine with one hand, he plucked the strawberry with the other. How sweet it tasted! [Source](https://www.graceguts.com/quotations/zen-story-tigers-and-a-strawberry)*
+
+It does feel like that sometimes. There are those conspiring against you, then there are those slowly gnawing away at your only chance of getting what you want. I’ve felt immense anger at a handful of loved ones from deep in my past as well as a few I lost recently for the immense hole they left in my life, and the ensuing despair that they let me fall into. Then I look around and there’s this city that’s full of life and is inviting me to connect and grow into the person I know deep down I’m capable of being.
+
+These three months I spent in NYC shuffled from being full of excitement, to deeply lonely, to so enriching that I lost track of weeks. The summer in the bay area feels like such a blur, a remnant of a past life I no longer recognize, having grown to be this traveler through a back-country of emotions. Everything has such a new texture to it. It’s neither rosy nor dark, just completely newborn. 
+
+I started the year in the darkest of winters I’ve ever experienced, waiting eagerly for the tiniest drop of sunlight to stream through the blanket of gray that overtakes Ithaca for months. Giant slabs of ice slowed down a luminous, rippling Lake Cayuga to absolute stillness, reflecting nothing in particular. I poured myself into my work, making electrons criss-cross PN junctions in patterns that lead to intelligent beings emerging. Then I made that intelligence learn to make other intelligences emerge.  Some of my best work came out of this time.
+
+Then came another summer in sunny northern California where I repeated the ritual of driving reckless on freeways, staying overnight at national parks, and showing up to intern events. The cutest piece of it all was the quaint Japanese neighborhood in San Jose that I stayed at with a corner coffee shop that once was a gas station, now frequented by locals with their kids and grandkids. And a museum that preserves the injustices this country flayed upon its Japanese immigrants during WWII. I spent mornings making intelligence run fast, afternoons enjoying Pho, and evenings watching the sun splash waves of color over my neighborhood.
+
+Then came the long-awaited fall in NYC where I saw a city and its people transform in real-time. Green turned to orange and burgundy, turned to barren branches that left behind an imposing concrete jungle. Tank tops and bright dresses made way for dark coats and muted scarves. It looks most beautiful before a storm, she rightfully said, a few days before letting me go. I searched for any semblance of security in the tides that suddenly swept over my life - strangers at Luma events, work, Central Park runs. I really forgot who I was in the suddenness of this heartbreak that fractured my vision of the future, stifled my capacity to drain the reservoir of love I hold within me, and deprived me of my best friend.
+
+Everything is self-knowledge. I realize that all that happens to us, however damning, is fuel for the fire of authenticity that burns within, waiting to devour the world at large. We are the universe experiencing itself. All that happens, good or bad, is the universe speaking to itself. 
+
+Through all of this I’m learning to come back to myself. There are times when I’m slowly just wandering off the path I’ve embarked on, drifting away from my core values, and it takes moments like these to return myself to the life I want to design. One centered around authenticity, patience, and empathy. There indeed are tigers waiting for us above and below, but there are just as many strawberries around us that we can simply choose to find. There must be more finding, less searching, because there’s so much that we miss. 
+
+I first came across this Zen parable that this post begins with through a poem posted across subway trains in NYC. It reminds me of the life we try to live, running away or towards something, and only in crises do we realize how beautiful life already is. It reminds me of the diversity and liveliness of NYC, where hustle and ambition coexist with a love for living and mingling. It’s unique and it’s been calling to me all this time.
